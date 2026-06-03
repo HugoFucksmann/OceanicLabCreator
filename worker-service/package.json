@@ -1,0 +1,45 @@
+{
+  "name": "@oceaniclab/worker-service",
+  "version": "1.0.0",
+  "description": "Handles heavy background jobs for OceanicLab Creator.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "dotenv -e ../.env.local -- ts-node-dev --respawn src/index.ts",
+    "dev:ngrok": "ts-node-dev src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "lint": "eslint --ext .ts ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/storage": "^7.11.0",
+    "@google/genai": "^1.19.0",
+    "@oceaniclab/shared": "workspace:*",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "form-data": "^4.0.0",
+    "google-auth-library": "^10.3.0",
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/express": "^4.17.23",
+    "@types/jest": "^30.0.0",
+    "@types/mercadopago": "^1.5.11",
+    "@types/node": "^24.3.0",
+    "@types/uuid": "^9.0.8",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.1.0",
+    "concurrently": "^9.2.0",
+    "eslint": "^8.57.0",
+    "jest": "^30.0.5",
+    "ngrok": "5.0.0-beta.2",
+    "ts-jest": "^29.4.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.2"
+  }
+}

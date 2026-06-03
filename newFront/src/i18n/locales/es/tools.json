@@ -1,0 +1,54 @@
+{
+  "image": {
+    "title": "Generación de Imagen",
+    "promptPlaceholder": "Describe la imagen que deseas generar...",
+    "parameters": {
+      "title": "Parámetros",
+      "aspectRatio": "Relación de Aspecto",
+      "numberOfImages": "Número de Imágenes",
+      "resolution": "Resolución",
+      "textRendering": "Renderizado de Texto",
+      "textRenderingOptions": {
+        "standard": "Estándar",
+        "advanced": "Avanzado"
+      }
+    },
+    "referenceImages": {
+      "title": "Imágenes de Referencia",
+      "subtitle": "Solo para modelos Gemini.",
+      "addImage": "Agregar Imagen",
+      "geminiRequired": "Modelo Gemini seleccionado para usar imágenes de referencia.",
+      "noGeminiAvailable": "No hay modelo Gemini disponible para usar esta función."
+    },
+    "generate": "Generar",
+    "generating": "Generando...",
+    "estimatedCost": "Costo Estimado",
+    "credits": "créditos",
+    "selectModel": "Seleccionar Modelo"
+  },
+  "video": {
+    "title": "Generación de Video",
+    "promptPlaceholder": "Describe el video que deseas generar...",
+    "parameters": {
+      "title": "Parámetros",
+      "duration": "Duración (s)",
+      "aspectRatio": "Relación de Aspecto",
+      "resolution": "Resolución"
+    },
+    "referenceImages": {
+      "title": "Imágenes de Referencia",
+      "refTypes": {
+        "ingredients": "Ingredientes",
+        "style": "Estilo",
+        "frames": "Fotogramas"
+      },
+      "refLabel": "Ref {{number}}"
+    },
+    "enhancePrompt": "Mejorar prompt",
+    "generate": "Generar",
+    "generating": "Generando...",
+    "estimatedCost": "Costo Estimado",
+    "credits": "créditos",
+    "selectModel": "Seleccionar Modelo"
+  }
+}

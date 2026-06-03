@@ -1,0 +1,42 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "library": "Biblioteca",
+    "tools": "Herramientas",
+    "settings": "Configuración",
+    "projects": "Proyectos",
+    "logout": "Cerrar Sesión",
+    "profile": "Perfil",
+    "home": "Inicio",
+    "imageGeneration": "Generar Imagen",
+    "videoGeneration": "Generar Video",
+    "chatEdit": "Editar Imagen",
+    "videoEdit": "Editar Video",
+    "premiumPlans": "Planes Premium",
+    "alpha": "ALPHA",
+    "creation": "Creación",
+    "editing": "Edición",
+    "signIn": "Iniciar Sesión",
+    "signOut": "Cerrar Sesión",
+    "activityCenter": {
+      "title": "Centro de Actividad"
+    },
+    "faq": "Preguntas Frecuentes",
+    "credits": "Créditos"
+  },
+  "header": {
+    "notifications": "Notificaciones",
+    "help": "Ayuda",
+    "openActivityCenter": "Abrir centro de actividad",
+    "openSidebar": "Abrir menú lateral"
+  },
+  "projectSelector": {
+    "currentProject": "Proyecto Actual",
+    "allProjects": "Todos los Proyectos",
+    "selectProject": "Seleccionar Proyecto",
+    "newProject": "Nuevo Proyecto"
+  },
+  "footer": {
+    "copyright": "© 2024 Oceanic Lab. Todos los derechos reservados."
+  }
+}

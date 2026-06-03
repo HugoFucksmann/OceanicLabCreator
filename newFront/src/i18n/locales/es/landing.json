@@ -1,0 +1,139 @@
+{
+  "hero": {
+    "title": "Crea contenido visual impresionante con IA",
+    "subtitle": "Genera y edita imágenes y videos de alta calidad en segundos. Potenciado por los modelos de IA más avanzados.",
+    "cta": "Comenzar Gratis",
+    "viewPlans": "Ver Planes"
+  },
+  "features": {
+    "mainTitle": "Herramientas Poderosas para Creadores",
+    "mainSubtitle": "Todo lo que necesitas para crear contenido visual profesional",
+    "styleTransfer": {
+      "title": "Transferencia de Estilo Instantánea",
+      "subtitle": "Transforma tus imágenes con estilos artísticos únicos",
+      "original": "Original",
+      "vanGogh": "Van Gogh",
+      "comic": "Cómic",
+      "cyberpunk": "Cyberpunk",
+      "styledImageAlt": "Imagen con estilo {{styleName}}"
+    },
+    "upscale": {
+      "title": "Mejora de Imagen con IA",
+      "subtitle": "Aumenta la resolución y calidad de tus imágenes sin perder detalles",
+      "alt": "Comparación de mejora de imagen"
+    },
+    "videoComposition": {
+      "title": "Composición Mágica de Video",
+      "subtitle": "Combina elementos y crea videos profesionales con IA",
+      "subjectAlt": "Sujeto del video",
+      "furnitureAlt": "Mobiliario del video"
+    },
+    "advertising": {
+      "title": "Creación Profesional de Publicidad",
+      "subtitle": "Genera anuncios impactantes en minutos",
+      "adThumbnailAlt": "Miniatura del anuncio {{adId}}"
+    },
+    "imageComparison": {
+      "beforeAlt": "Antes - {{alt}}",
+      "afterAlt": "Después - {{alt}}",
+      "compareLabel": "Comparar antes y después"
+    }
+  },
+  "stats": {
+    "mainTitle": "Números que Hablan",
+    "mainSubtitle": "Creadores de todo el mundo confían en nosotros",
+    "imagesGenerated": "Imágenes Generadas",
+    "videosCreated": "Videos Creados",
+    "magicEdits": "Ediciones Mágicas"
+  },
+  "useCases": {
+    "mainTitle": "Casos de Uso",
+    "arrowPrevious": "Anterior",
+    "arrowNext": "Siguiente",
+    "viewMoreButton": "Ver Más",
+    "designers": {
+      "profile": "Diseñadores",
+      "title": "Diseño Gráfico Profesional",
+      "description": "Crea diseños impactantes con herramientas de IA avanzadas"
+    },
+    "marketers": {
+      "profile": "Marketers",
+      "title": "Campañas de Marketing",
+      "description": "Genera contenido visual para tus campañas en minutos"
+    },
+    "filmmakers": {
+      "profile": "Cineastas",
+      "title": "Producción de Video",
+      "description": "Edita y crea videos profesionales con IA"
+    },
+    "contentCreators": {
+      "profile": "Creadores de Contenido",
+      "title": "Contenido para Redes Sociales",
+      "description": "Crea contenido viral para todas tus plataformas"
+    },
+    "artDirectors": {
+      "profile": "Directores de Arte",
+      "title": "Dirección Artística",
+      "description": "Visualiza y materializa tus conceptos creativos"
+    },
+    "photographers": {
+      "profile": "Fotógrafos",
+      "title": "Edición Fotográfica",
+      "description": "Mejora y transforma tus fotografías con IA"
+    }
+  },
+  "pricing": {
+    "mainTitle": "Planes para Cada Necesidad",
+    "mainSubtitle": "Elige el plan perfecto para ti",
+    "freePlanCard": {
+      "title": "Gratis",
+      "description": "Perfecto para comenzar",
+      "feature1": "100 créditos mensuales",
+      "feature2": "Generación básica de imágenes",
+      "feature3": "Resolución estándar",
+      "button": "Comenzar Gratis"
+    },
+    "payAsYouGoCard": {
+      "title": "Pago por Uso",
+      "description": "Flexibilidad total para tus necesidades",
+      "feature1": "Sin suscripción mensual",
+      "feature2": "Compra créditos cuando los necesites",
+      "feature3": "Acceso a todas las funciones premium",
+      "button": "Comprar Créditos"
+    },
+    "bottomTextPrefix": "¿Necesitas más?",
+    "bottomTextLink": "Ver todos los planes"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber",
+    "question1": "¿Cómo funcionan los créditos?",
+    "answer1": "Cada generación consume créditos según la complejidad. Las imágenes básicas usan menos créditos que los videos de alta resolución.",
+    "question2": "¿Puedo cancelar en cualquier momento?",
+    "answer2": "Sí, puedes cancelar tu suscripción en cualquier momento sin penalización.",
+    "question3": "¿Qué modelos de IA utilizan?",
+    "answer3": "Utilizamos los modelos más avanzados de Google (Imagen, Gemini, Veo) y otros líderes de la industria.",
+    "question4": "¿Los contenidos generados son de mi propiedad?",
+    "answer4": "Sí, todo el contenido que generes es completamente tuyo."
+  },
+  "visualShowcase": {
+    "title": "Crea Contenido Visual Impresionante",
+    "subtitle": "Descubre el poder de la IA para transformar tus ideas en realidad"
+  },
+  "footer": {
+    "tagline": "Crea contenido visual impresionante con IA",
+    "productTitle": "Producto",
+    "imageGeneration": "Generación de Imágenes",
+    "videoGeneration": "Generación de Videos",
+    "imageEditing": "Edición de Imágenes",
+    "videoEditing": "Edición de Videos",
+    "companyTitle": "Empresa",
+    "aboutUs": "Acerca de",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "legalTitle": "Legal",
+    "terms": "Términos de Servicio",
+    "privacy": "Política de Privacidad",
+    "copyright": "© {{year}} OceanicLab. Todos los derechos reservados."
+  }
+}

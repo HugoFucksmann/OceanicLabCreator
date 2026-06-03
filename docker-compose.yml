@@ -1,0 +1,124 @@
+# ============================================================================
+# Docker Compose for Local Development
+# ============================================================================
+# This file orchestrates:
+# - Supabase (via supabase CLI, not directly in this compose)
+# - api-service
+# - worker-service
+# - GCS emulator (optional, for local testing without real GCS)
+#
+# Usage:
+#   1. Start Supabase first: npx supabase start
+#   2. Then: docker-compose up --build
+# ============================================================================
+
+version: '3.8'
+
+services:
+  # ============================================================================
+  # API Service
+  # ============================================================================
+  api-service:
+    build:
+      context: .
+      dockerfile: Dockerfile.cloudrun
+    container_name: oceaniclab-api
+    ports:
+      - "3000:8080"
+    environment:
+      - NODE_ENV=development
+      - PORT=8080
+      # Supabase local URLs
+      - SUPABASE_URL=http://host.docker.internal:54321
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY:-your-service-role-key}
+      - SUPABASE_JWT_SECRET=${SUPABASE_JWT_SECRET:-super-secret-jwt-token-with-at-least-32-characters-long}
+      # GCS (will use fake-gcs-server if enabled)
+      - GCS_TEMP_BUCKET_NAME=dev-oceaniclab-temp
+      - GCS_FINAL_BUCKET_NAME=dev-oceaniclab-final
+      - STORAGE_EMULATOR_HOST=http://gcs-emulator:4443
+      # Worker URL (internal docker network)
+      - WORKER_URL=http://worker-service:8080
+      # Feature flags
+      - MOCK_VIDEO_GENERATION=true
+      # API keys from .env.local
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - STABILITY_API_KEY=${STABILITY_API_KEY:-}
+      - POLLO_API_KEY=${POLLO_API_KEY:-}
+      # CORS
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+    depends_on:
+      - worker-service
+      - gcs-emulator
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./credentials:/app/credentials:ro
+    networks:
+      - oceaniclab-network
+
+  # ============================================================================
+  # Worker Service
+  # ============================================================================
+  worker-service:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    container_name: oceaniclab-worker
+    ports:
+      - "8081:8080"
+    environment:
+      - NODE_ENV=development
+      - PORT=8080
+      # Supabase local URLs
+      - SUPABASE_URL=http://host.docker.internal:54321
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY:-your-service-role-key}
+      # GCS
+      - GCS_TEMP_BUCKET_NAME=dev-oceaniclab-temp
+      - GCS_FINAL_BUCKET_NAME=dev-oceaniclab-final
+      - STORAGE_EMULATOR_HOST=http://gcs-emulator:4443
+      # Feature flags
+      - MOCK_VIDEO_GENERATION=true
+      # API keys
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_API_KEY_WORKER=${GEMINI_API_KEY_WORKER:-}
+      - STABILITY_API_KEY=${STABILITY_API_KEY:-}
+      - POLLO_API_KEY=${POLLO_API_KEY:-}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./credentials:/app/credentials:ro
+    networks:
+      - oceaniclab-network
+
+  # ============================================================================
+  # GCS Emulator (fake-gcs-server)
+  # ============================================================================
+  gcs-emulator:
+    image: fsouza/fake-gcs-server:latest
+    container_name: oceaniclab-gcs
+    ports:
+      - "4443:4443"
+    command: ["-scheme", "http", "-port", "4443", "-public-host", "localhost:4443"]
+    volumes:
+      - gcs-data:/data
+    networks:
+      - oceaniclab-network
+
+networks:
+  oceaniclab-network:
+    driver: bridge
+
+volumes:
+  gcs-data:

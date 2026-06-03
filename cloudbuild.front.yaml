@@ -1,0 +1,13 @@
+steps:
+  # Instalar dependencias y build del frontend
+  - name: "gcr.io/cloud-builders/npm"
+    dir: "oceanic-front"
+    args: ["install"]
+
+  - name: "gcr.io/cloud-builders/npm"
+    dir: "oceanic-front"
+    args: ["run", "build"]
+
+  # Deploy a Firebase Hosting
+  - name: "gcr.io/firebase-deploy/firebase"
+    args: ["deploy", "--only", "hosting"]

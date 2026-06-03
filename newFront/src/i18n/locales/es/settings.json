@@ -1,0 +1,47 @@
+{
+  "title": "Configuración",
+  "profile": {
+    "title": "Perfil de Usuario",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "avatar": "Avatar",
+    "changeAvatar": "Cambiar Avatar",
+    "updateInfo": "Actualizar Información",
+    "bio": "Biografía",
+    "website": "Sitio Web"
+  },
+  "preferences": {
+    "title": "Preferencias",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeOptions": {
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "notifications": "Notificaciones",
+    "emailNotifications": "Notificaciones por Email",
+    "pushNotifications": "Notificaciones Push"
+  },
+  "account": {
+    "title": "Cuenta",
+    "changePassword": "Cambiar Contraseña",
+    "deleteAccount": "Eliminar Cuenta",
+    "dangerZone": "Zona de Peligro"
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "publicProfile": "Perfil Público",
+    "showActivity": "Mostrar Actividad",
+    "dataSharing": "Compartir Datos"
+  },
+  "actions": {
+    "save": "Guardar Cambios",
+    "cancel": "Cancelar",
+    "reset": "Restablecer"
+  },
+  "messages": {
+    "saved": "Configuración guardada exitosamente",
+    "error": "Error al guardar la configuración"
+  }
+}

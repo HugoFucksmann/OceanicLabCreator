@@ -1,0 +1,93 @@
+{
+  "title": "Editor de Imagen",
+  "tools": {
+    "clear": "Limpiar",
+    "background": "Fondo",
+    "resize": "Redimensionar",
+    "composition": "Dibujo",
+    "drawing": "Dibujo",
+    "adjust": "Ajustes",
+    "crop": "Recortar",
+    "filters": "Filtros",
+    "removeBackground": "Quitar Fondo",
+    "draw": "Dibujar",
+    "brush": "Pincel",
+    "text": "Texto"
+  },
+  "input": {
+    "placeholder": "Describe lo que quieres cambiar o generar...",
+    "uploadImage": "Subir Imagen",
+    "settings": "Configuración",
+    "generating": "Generando imagen..."
+  },
+  "adjustments": {
+    "title": "Adjustments",
+    "brightness": "Brightness",
+    "contrast": "Contrast",
+    "saturation": "Saturation",
+    "hue": "Hue",
+    "blur": "Blur",
+    "exposure": "Exposure",
+    "temperature": "Temperature",
+    "resetAll": "Reset All"
+  },
+  "background": {
+    "title": "Background Settings",
+    "description": "Remove the background from your image to add a custom color or keep it transparent.",
+    "remove": "Remove Background",
+    "removing": "Processing...",
+    "progress": "{{percent}}%",
+    "backgroundColor": "Background Color",
+    "transparent": "Transparent",
+    "solidColor": "Solid Color",
+    "reset": "Reset",
+    "done": "Done"
+  },
+  "resize": {
+    "title": "Resize Settings",
+    "aspectRatio": "Aspect Ratio",
+    "dimensions": "Dimensions: {{width}} × {{height}}",
+    "width": "Width",
+    "height": "Height"
+  },
+  "draw": {
+    "title": "Dibujar",
+    "brushSize": "Tamaño del Pincel",
+    "color": "Color",
+    "opacity": "Opacidad",
+    "eraser": "Borrador"
+  },
+  "canvas": {
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "resetZoom": "Restablecer Zoom",
+    "fitToScreen": "Ajustar a Pantalla"
+  },
+  "settings": {
+    "title": "Configuración de Imagen",
+    "name": "Nombre",
+    "dimensions": "Dimensiones",
+    "format": "Formato",
+    "quality": "Calidad"
+  },
+  "actions": {
+    "apply": "Aplicar",
+    "reset": "Restablecer",
+    "download": "Descargar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "clear": "Limpiar"
+  },
+  "confirmations": {
+    "clearAll": "¿Limpiar todo el contenido?",
+    "clear": "Limpiar",
+    "cancel": "Cancelar"
+  },
+  "messages": {
+    "processing": "Procesando...",
+    "saved": "Imagen guardada",
+    "error": "Error al procesar la imagen"
+  }
+}

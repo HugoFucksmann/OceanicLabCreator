@@ -1,0 +1,120 @@
+# ===============================================================
+# ARCHIVO DE PRUEBAS PARA LA API DE OCEANICLAB CREATOR
+# ===============================================================
+#
+# Instrucciones:
+# 1. Reemplaza el valor de @authToken con tu token JWT de Supabase.
+# 2. Para las peticiones que suben archivos (multipart/form-data),
+#    asegúrate de que las rutas a los archivos (ej. "< ./path/to/your/image.png")
+#    sean correctas en tu sistema local.
+#
+# ===============================================================
+
+# --- VARIABLES ---
+@baseUrl = http://localhost:3000/api
+@authToken = eyJhbGciOiJIUzI1NiIsImtpZCI6ImUwaWVVc1c0TWN5SWo0dFkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2Frc2Fmemd5bGtsbGNqdnh4a3JlLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiI2NGZlYzRjOS02NDRhLTQ0MWQtODk3NC02NmZjYWU5YTZlNjAiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzU1Mjc1MzM0LCJpYXQiOjE3NTUyNzE3MzQsImVtYWlsIjoiaHVnb2ZmdWtzbWFubkBnbWFpbC5jb20iLCJwaG9uZSI6IiIsImFwcF9tZXRhZGF0YSI6eyJwcm92aWRlciI6ImVtYWlsIiwicHJvdmlkZXJzIjpbImVtYWlsIl19LCJ1c2VyX21ldGFkYXRhIjp7ImVtYWlsIjoiaHVnb2ZmdWtzbWFubkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicGhvbmVfdmVyaWZpZWQiOmZhbHNlLCJzdWIiOiI2NGZlYzRjOS02NDRhLTQ0MWQtODk3NC02NmZjYWU5YTZlNjAifSwicm9sZSI6ImF1dGhlbnRpY2F0ZWQiLCJhYWwiOiJhYWwxIiwiYW1yIjpbeyJtZXRob2QiOiJwYXNzd29yZCIsInRpbWVzdGFtcCI6MTc1NTI3MTczNH1dLCJzZXNzaW9uX2lkIjoiMmUwMDg0OWEtMTFkNS00Y2RiLWEyYmUtYjA4NzI0ZDY2MmI1IiwiaXNfYW5vbnltb3VzIjpmYWxzZX0.b4MJ8QPdhbsJ1hdqcbn_Pnrt0v8klwarWZ_TUtPWNE4
+
+# Reemplaza esto con el ID de una tarea que hayas creado
+@taskId = 123e4567-e89b-12d3-a456-426614174000
+
+###
+# ===============================================================
+# WORKFLOW COMPLETO DE PRUEBA
+# ===============================================================
+
+# --- 1. CREAR UNA TAREA DE GENERACIÓN DE IMAGEN ---
+# @name textToImage
+# Descripción: Crea una tarea para generar una imagen a partir de un prompt.
+# La imagen de resultado se guardará en el bucket TEMPORAL.
+POST {{baseUrl}}/generation/image
+Authorization: Bearer {{authToken}}
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="prompt"
+
+A stunning photorealistic portrait of a cat wearing a tiny wizard hat
+------WebKitFormBoundary
+Content-Disposition: form-data; name="model"
+
+stable-image-core
+------WebKitFormBoundary--
+
+###
+
+# --- 2. CONSULTAR ESTADO DE LA TAREA ---
+# @name getTaskStatus
+# Descripción: Obtiene el estado de la tarea. Reemplaza @taskId con el ID de la respuesta anterior.
+# Deberías ver el estado cambiar de "pending" a "processing" y finalmente a "completed".
+# El campo "result.gcs_path" apuntará a un archivo en el bucket TEMPORAL.
+GET {{baseUrl}}/tasks/{{taskId}}
+Authorization: Bearer {{authToken}}
+
+###
+
+# --- 3. OBTENER URL DEL RESULTADO (PREVIEW) ---
+# @name getMediaUrl
+# Descripción: Una vez que la tarea está "completed", usa este endpoint para obtener una URL firmada
+# y de corta duración para ver el resultado desde el bucket TEMPORAL.
+GET {{baseUrl}}/media/{{taskId}}
+Authorization: Bearer {{authToken}}
+
+###
+
+# --- 4. CONFIRMAR Y GUARDAR EL RESULTADO ---
+# @name confirmTask
+# Descripción: Si te gusta el resultado, llama a este endpoint para mover el archivo
+# del bucket temporal al bucket PERMANENTE.
+POST {{baseUrl}}/tasks/{{taskId}}/confirm
+Authorization: Bearer {{authToken}}
+
+###
+
+# --- (OPCIONAL) VERIFICAR LA TAREA FINALIZADA ---
+# @name getFinalTaskStatus
+# Descripción: Si vuelves a consultar la tarea después de confirmarla, verás que
+# el "result.gcs_path" ahora apunta al bucket PERMANENTE.
+GET {{baseUrl}}/tasks/{{taskId}}
+Authorization: Bearer {{authToken}}
+
+###
+# ===============================================================
+# OTROS ENDPOINTS DE EDICIÓN
+# ===============================================================
+
+# --- ELIMINAR FONDO ---
+# @name removeBackground
+POST {{baseUrl}}/edit/image/remove-background
+Authorization: Bearer {{authToken}}
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="image"; filename="cat.png"
+Content-Type: image/png
+
+< ./path/to/your/image.png
+------WebKitFormBoundary--
+
+###
+
+# --- INPAINT (RELLENAR) ---
+# @name inpaintImage
+POST {{baseUrl}}/edit/image/inpaint
+Authorization: Bearer {{authToken}}
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="prompt"
+
+a bright red apple
+------WebKitFormBoundary
+Content-Disposition: form-data; name="image"; filename="image.png"
+Content-Type: image/png
+
+< ./path/to/your/image.png
+------WebKitFormBoundary
+Content-Disposition: form-data; name="mask"; filename="mask.png"
+Content-Type: image/png
+
+< ./path/to/your/mask.png
+------WebKitFormBoundary--

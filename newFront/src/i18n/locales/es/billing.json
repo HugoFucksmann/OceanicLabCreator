@@ -1,0 +1,79 @@
+{
+  "header": {
+    "title": "Gestión de Cuenta",
+    "subtitle": "Administra tus créditos y suscripción",
+    "storage": "Almacenamiento",
+    "credits": "Créditos"
+  },
+  "plans": {
+    "title": "Planes Disponibles",
+    "free": {
+      "name": "Gratis",
+      "price": "$0",
+      "period": "por mes",
+      "description": "Perfecto para comenzar",
+      "features": [
+        "100 créditos mensuales",
+        "Generación básica de imágenes",
+        "Resolución estándar",
+        "Soporte por email"
+      ],
+      "button": "Plan Actual"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$19",
+      "period": "por mes",
+      "description": "Para creadores profesionales",
+      "features": [
+        "1000 créditos mensuales",
+        "Generación avanzada",
+        "Alta resolución",
+        "Soporte prioritario"
+      ],
+      "button": "Actualizar"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "Personalizado",
+      "period": "",
+      "description": "Para equipos y empresas",
+      "features": [
+        "Créditos ilimitados",
+        "API dedicada",
+        "Soporte 24/7",
+        "Gestión de equipo"
+      ],
+      "button": "Contactar"
+    }
+  },
+  "credits": {
+    "title": "Paquetes de Créditos",
+    "subtitle": "Compra créditos adicionales cuando los necesites",
+    "packages": {
+      "small": {
+        "amount": "100 créditos",
+        "price": "$5",
+        "button": "Comprar"
+      },
+      "medium": {
+        "amount": "500 créditos",
+        "price": "$20",
+        "button": "Comprar"
+      },
+      "large": {
+        "amount": "1000 créditos",
+        "price": "$35",
+        "button": "Comprar"
+      }
+    }
+  },
+  "purchases": {
+    "title": "Historial de Compras",
+    "date": "Fecha",
+    "description": "Descripción",
+    "amount": "Monto",
+    "status": "Estado",
+    "noPurchases": "No tienes compras registradas"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "list": {
+    "title": "Mis Proyectos",
+    "newProject": "Nuevo Proyecto",
+    "filter": "Filtrar por..."
+  },
+  "status": {
+    "active": "Activo",
+    "archived": "Archivado",
+    "completed": "Completado"
+  }
+}

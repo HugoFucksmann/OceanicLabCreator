@@ -1,0 +1,30 @@
+# supabase/config.toml
+
+# This is a standard configuration file for a Supabase project.
+# It tells the Supabase CLI how to interact with your local development environment.
+
+# A unique identifier for your project. Defaults to the directory name.
+project_id = "backendOceanic"
+
+[api]
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+# The port for your local database.
+port = 54325
+major_version = 15
+
+[studio]
+port = 54323
+
+# The auth section configures authentication settings for your project.
+[auth]
+# The duration that JWTs are valid for, in seconds.
+jwt_expiry = 3600
+
+# The realtime section configures the Realtime server.
+[realtime]
+enabled = true

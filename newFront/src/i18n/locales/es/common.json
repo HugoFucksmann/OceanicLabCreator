@@ -1,0 +1,67 @@
+{
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "download": "Descargar",
+    "upload": "Subir",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "select": "Seleccionar",
+    "deselect": "Deseleccionar",
+    "selectAll": "Seleccionar Todo",
+    "deselectAll": "Deseleccionar Todo",
+    "settings": "Configuración",
+    "view": "Ver",
+    "share": "Compartir"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "processing": "Procesando",
+    "completed": "Completado",
+    "failed": "Fallido",
+    "loading": "Cargando",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "messages": {
+    "error": "Ha ocurrido un error",
+    "success": "Operación exitosa",
+    "loading": "Cargando...",
+    "noData": "No hay datos disponibles",
+    "confirmDelete": "¿Estás seguro de que deseas eliminar esto?",
+    "deleteSuccess": "Eliminado exitosamente",
+    "saveSuccess": "Guardado exitosamente"
+  },
+  "selection": {
+    "selected": "{{count}} seleccionado",
+    "selected_plural": "{{count}} seleccionados",
+    "noSelection": "Ningún elemento seleccionado"
+  },
+  "modal": {
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "delete": "Eliminar"
+  },
+  "tasks": {
+    "title": "Tareas en Progreso",
+    "noActiveTasks": "No hay tareas activas en este momento.",
+    "taskItem": "Tarea de imagen/video",
+    "status": "Estado",
+    "blockingMessage": "Tu plan actual solo permite una generación a la vez. Podrás crear nuevas tareas cuando esta finalice."
+  },
+  "media": {
+    "details": "Detalles",
+    "prompt": "Prompt",
+    "model": "Modelo",
+    "status": "Estado",
+    "loadingMedia": "Cargando media...",
+    "generatedMedia": "Media generada",
+    "noPrompt": "Sin prompt"
+  }
+}

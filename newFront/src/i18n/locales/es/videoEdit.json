@@ -1,0 +1,73 @@
+{
+  "title": "Editor de Video",
+  "tools": {
+    "text": "Text to Video",
+    "images": "Images to Video",
+    "ingredients": "Ingredients to Video"
+  },
+  "input": {
+    "placeholders": {
+      "text": "Describe the video you want to generate...",
+      "images": "Describe the movement and animation...",
+      "ingredients": "Describe how to use the ingredients..."
+    },
+    "generating": "Generating video...",
+    "uploadReference": "Upload Reference"
+  },
+  "settings": {
+    "title": "Generation Settings",
+    "resolution": "Resolution",
+    "aspectRatio": "Aspect Ratio",
+    "duration": "Duration",
+    "videoCount": "Number of Videos",
+    "model": "Model",
+    "done": "Done",
+    "resolutions": {
+      "720p": "720p (1280x720)",
+      "1080p": "1080p (1920x1080)",
+      "4K": "4K (3840x2160)"
+    },
+    "aspectRatios": {
+      "16:9": "16:9 (Landscape)",
+      "9:16": "9:16 (Portrait)",
+      "1:1": "1:1 (Square)"
+    },
+    "durations": {
+      "4": "4 seconds",
+      "8": "8 seconds"
+    }
+  },
+  "timeline": {
+    "title": "Timeline",
+    "trim": "Trim",
+    "cut": "Cut",
+    "extend": "Extend"
+  },
+  "controls": {
+    "play": "Play",
+    "pause": "Pause",
+    "cut": "Cut Video",
+    "extend": "Extend Video",
+    "download": "Download",
+    "settings": "Settings"
+  },
+  "preview": {
+    "title": "Preview",
+    "loading": "Loading video...",
+    "error": "Error loading video"
+  },
+  "export": {
+    "title": "Export Video",
+    "format": "Format",
+    "quality": "Quality",
+    "download": "Download"
+  },
+  "messages": {
+    "selectModel": "Please select a model in settings first.",
+    "taskStarted": "Generation task started!",
+    "generationFailed": "Failed to start generation: {{error}}",
+    "processing": "Processing...",
+    "saved": "Video saved",
+    "error": "Error processing video"
+  }
+}

@@ -1,0 +1,42 @@
+# ================================================
+# .dockerignore - Excluir archivos innecesarios
+# ================================================
+
+# Frontends (no necesarios para backend)
+newFront/
+oceanic-front/
+
+# Node modules locales (se reinstalan en Docker)
+node_modules/
+*/node_modules/
+
+# Archivos de desarrollo
+*.log
+*.md
+.git/
+.gitignore
+.env*
+!.env.example
+
+# Tests y documentación
+**/*.test.ts
+**/*.spec.ts
+**/tests/
+docs/
+
+# Archivos de configuración IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Scripts de deploy (no necesarios dentro de la imagen)
+scripts/

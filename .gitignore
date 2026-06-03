@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+package-lock.json
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+supabase_log.txt
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials & Secrets
+.env
+.env.local
+.env.production
+oceaniclabcreator-469401-bd8efcc18ddb.json
+credentials/
+
+# Backups & Temp files
+*.backup
+_tmp_*
+
+# Large media assets (>50MB, exceeds GitHub limit)
+newFront/public/assets/videos/showcase/
+

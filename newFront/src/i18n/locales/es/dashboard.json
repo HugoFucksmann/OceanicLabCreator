@@ -1,0 +1,71 @@
+{
+  "welcome": "Bienvenido, {{name}}",
+  "hero": {
+    "badge": "AI Studio v2.0",
+    "title": "Create Art",
+    "titleHighlight": "Art",
+    "subtitle": "Beyond Limits",
+    "description": "Transform your ideas into reality. Use our suite of AI tools designed for professional creators."
+  },
+  "tools": {
+    "imageGeneration": {
+      "title": "Generación de Imágenes",
+      "description": "Crea imágenes impresionantes con el modelo Nanobanana"
+    },
+    "videoGeneration": {
+      "title": "Generación de Videos",
+      "description": "Da vida a tus ideas con Veo"
+    },
+    "chatEdit": {
+      "title": "Edición por Chat",
+      "description": "Refina creaciones usando lenguaje natural"
+    },
+    "videoEdit": {
+      "title": "Edición de Video",
+      "description": "Mejora y transforma videos existentes"
+    }
+  },
+  "promptGuides": {
+    "sectionTitle": "Guías de Prompts",
+    "sectionSubtitle": "Aprende a crear mejores prompts",
+    "category": "Learning",
+    "readTime": "5 min read",
+    "readGuide": "Leer Guía",
+    "proTip": "Consejo Pro",
+    "readyToApply": "¿Listo para aplicar lo que aprendiste?",
+    "startCreating": "Comenzar a Crear",
+    "copied": "¡Copiado!",
+    "copy": "Copiar",
+    "prompt": "Prompt",
+    "guides": {
+      "anatomy": {
+        "title": "Anatomía de un Prompt Perfecto",
+        "description": "Domina la estructura fundamental para comunicarte con IA.",
+        "category": "Básicos",
+        "readTime": "3 min"
+      },
+      "nanobanana": {
+        "title": "Dominando Imágenes con Nanobanana",
+        "description": "Desbloquea todo el potencial de nuestro modelo propietario Nanobanana.",
+        "category": "Gen. Imagen",
+        "readTime": "5 min"
+      },
+      "veo": {
+        "title": "Creación de Videos con Veo",
+        "description": "Crea gráficos en movimiento y clips cinematográficos impresionantes usando Veo.",
+        "category": "Gen. Video",
+        "readTime": "4 min"
+      }
+    }
+  },
+  "sections": {
+    "recentProjects": "Proyectos Recientes",
+    "recentActivity": "Actividad Reciente",
+    "promptGuides": "Guías de Prompts",
+    "promptGuidesSubtitle": "Aprende a crear mejores prompts",
+    "communityGallery": "Explora creaciones de nuestra comunidad",
+    "communityGallerySubtitle": "Inspírate con lo que otros están creando",
+    "galleryComingSoon": "Galería próximamente..."
+  },
+  "emptyState": "No tienes proyectos recientes. ¡Crea uno nuevo!"
+}
